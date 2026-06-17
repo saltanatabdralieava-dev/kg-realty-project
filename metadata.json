@@ -1,0 +1,8 @@
+{
+  "name": "Кыргызстан Кыймылсыз Мүлк Порталы",
+  "description": "Уйлөрду, батирлерди жана жер тилкелерин сатуу жана ижарага алуу боюнча заманбап кызмат көрсөтүү платформасы.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
